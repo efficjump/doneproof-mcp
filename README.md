@@ -1,3 +1,5 @@
+**English** | [한국어](README.ko.md)
+
 # DoneProof MCP
 
 [![CI](https://github.com/efficjump/doneproof-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/efficjump/doneproof-mcp/actions/workflows/ci.yml)
